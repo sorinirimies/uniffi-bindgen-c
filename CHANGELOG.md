@@ -4,18 +4,33 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.2.1](https://github.com/sorinirimies/uniffi-bindgen-c/compare/v0.2.0...v0.2.1) — 2026-12-07
+
+### 📦 Dependencies
+
+- Update lockfiles (serde_json 1.0.157 security fix) ([`f5efd6f`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/f5efd6f6463523be71e9466f5ef0213c26010b0e))
+- Nightly cargo update 2026-12-05 ([`db8396c`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/db8396cdd72905f45cc022d3d5b1b0aa8ed004d8))
+- Nightly cargo update 2026-12-02 ([`94ead4d`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/94ead4de0b4abec0452b7576b36fd64e46aa3b16))
+- Nightly cargo update 2026-11-27 ([`def5649`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/def56494239446ebcd724f955a65667364daf541))
+
+### 🔄 CI and release
+
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`3cdd950`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/3cdd9500d41f481a74e3a5ce02d4c4261c0b34af))
+- Mirror the default branch and tags to Codeberg ([`4a962f2`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/4a962f29b804f91f2729e7a64a960f67e376e7c3))
+
 ## [0.2.0](https://github.com/sorinirimies/uniffi-bindgen-c/compare/v0.1.1...v0.2.0) — 2026-11-26
 
 ### ⚠️ Breaking changes
 
-- Support UniFFI 0.33 ([`306d5f7`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/306d5f77f7993dd4a5c1ef5ed0affbef99455bd1))
+- Support UniFFI 0.33 ([`cf6ecd1`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/cf6ecd14cf5b4fa4c21846b2d69b4e8a431ac11c))
 
 ### ✨ Features
 
-- Support UniFFI 0.33 ([`306d5f7`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/306d5f77f7993dd4a5c1ef5ed0affbef99455bd1))
+- Support UniFFI 0.33 ([`cf6ecd1`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/cf6ecd14cf5b4fa4c21846b2d69b4e8a431ac11c))
 
 ### 📦 Dependencies
 
+- Nightly cargo update 2026-11-26 ([`881031c`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/881031c3a7c158b09d77c052f5c539dadaf63821))
 - Nightly cargo update 2026-11-24 ([`3923596`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/392359687f1793452b1065ce7204b59dfb446618))
 - Nightly cargo update 2026-11-17 ([`b86b352`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/b86b352c35f5d789a82fe8c5d495548881ae877d))
 - Nightly cargo update 2026-11-14 ([`b2afc54`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/b2afc54ef7eabfb7d2bcb60e45f42ddaf37d8424))
@@ -29,7 +44,7 @@ All notable changes to this project are documented here. It is generated from
 
 ### 💄 Style
 
-- Collapse nested if ([`78935e5`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/78935e51b444cdc6be4b7faa3a3dd912bcd37bb4))
+- Collapse nested if ([`73bab16`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/73bab16bcdc35c91ec680611a107749aef76219f))
 
 ## [0.1.1](https://github.com/sorinirimies/uniffi-bindgen-c/compare/v0.1.0...v0.1.1) — 2026-11-08
 
