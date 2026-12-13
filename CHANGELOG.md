@@ -4,6 +4,19 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.2.2](https://github.com/sorinirimies/uniffi-bindgen-c/compare/v0.2.1...v0.2.2) — 2026-12-13
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-12 ([`349b26f`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/349b26f6fdfd8b3ec50d73c1ebe9620981380804))
+- Nightly cargo update 2026-12-11 ([`a51ac6f`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/a51ac6f23d0b4c288695b53621943e2110ca7a52))
+- Nightly cargo update 2026-12-10 ([`f92d677`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/f92d677fa1873af61cbe408f9f5217a10042cd89))
+- Nightly cargo update 2026-12-09 ([`ee62572`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/ee62572ebdebdabce4de388025ec06396835ab5b))
+
+### 🔧 Chores
+
+- **license:** Dual license under MIT OR Apache-2.0 ([`31cdd0b`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/31cdd0b882cafb89556cd904163e218a4a202af1))
+
 ## [0.2.1](https://github.com/sorinirimies/uniffi-bindgen-c/compare/v0.2.0...v0.2.1) — 2026-12-07
 
 ### 📦 Dependencies
