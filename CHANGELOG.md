@@ -4,6 +4,20 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.2.3](https://github.com/sorinirimies/uniffi-bindgen-c/compare/v0.2.2...v0.2.3) — 2026-12-26
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-26 ([`64ac640`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/64ac6405af190cb6a82058d2b0ab997a404cfb80))
+- Nightly cargo update 2026-12-25 ([`92f5fbe`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/92f5fbeaed7b2563f79302e659e626aeb5bed107))
+- Nightly cargo update 2026-12-24 ([`6a3ce76`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/6a3ce765f75a57baf48e8d4b85e50e0f05e1b181))
+- Nightly cargo update 2026-12-23 ([`03edbac`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/03edbacfe13b3b27e6fa9b3af2d60a92b611d1dd))
+- Nightly cargo update 2026-12-22 ([`72664e8`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/72664e8c18a13295232e18fa432bd49ed7cb58ed))
+- Nightly cargo update 2026-12-20 ([`36775f3`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/36775f3ce88aaab973d67cf595106dacdf61d638))
+- Nightly cargo update 2026-12-19 ([`54f6c67`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/54f6c672cac116d5ad66c1a22324f51618c1b88e))
+- Nightly cargo update 2026-12-16 ([`bcf1a11`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/bcf1a11fce58d62a7e6e75dcf829e17bb5f96d58))
+- Nightly cargo update 2026-12-14 ([`2dc862c`](https://github.com/sorinirimies/uniffi-bindgen-c/commit/2dc862c78ca7286d16fad279800110ea59b13445))
+
 ## [0.2.2](https://github.com/sorinirimies/uniffi-bindgen-c/compare/v0.2.1...v0.2.2) — 2026-12-13
 
 ### 📦 Dependencies
